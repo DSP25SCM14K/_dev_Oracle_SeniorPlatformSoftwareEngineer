@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio for Oracle senior platform software engineering, distributed systems, Java, GoLang, C#/.NET, Python, cloud services, reliability, livesite operations, and Agentic AI."
+    />
+    <title>Dev Kumar | Senior Platform Software Engineer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="signal-canvas" aria-hidden="true"></canvas>
+    <div class="page-shell">
+      <header class="topbar" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>
+            <strong>Dev Kumar</strong>
+            <small>Senior Platform Software Engineer</small>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="Portfolio sections">
+          <a href="#platform">Platform</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+        </nav>
+        <div class="profile-links" aria-label="Profile links">
+          <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero section-band">
+          <div class="hero-grid">
+            <div class="hero-copy reveal">
+              <p class="eyebrow">Java | GoLang | C#/.NET | Python | OCI-ready platforms</p>
+              <h1>Platform services built for scale, readiness, and operational clarity.</h1>
+              <p class="hero-lede">
+                I build distributed services, cloud automation, and reliable API platforms that stay understandable
+                under pressure: region build-out readiness, health checks, deployment sequencing, rollback paths,
+                livesite loops, and production-grade service contracts.
+              </p>
+              <p class="dynamic-line" aria-live="polite">
+                Current build signal:
+                <span id="rotating-signal">idempotent services that keep work safe across retries</span>
+              </p>
+              <div class="hero-actions" aria-label="Primary actions">
+                <a class="button primary" href="#projects">Explore Projects</a>
+                <a class="button secondary" href="#platform">Trace Architecture</a>
+              </div>
+            </div>
+
+            <div class="hero-visual reveal">
+              <div class="image-stage" data-tilt-card>
+                <img
+                  src="assets/oracle-platform-hero.png"
+                  alt="Dark cloud platform control plane with distributed service nodes, Kubernetes clusters, queue streams, observability panels, and regional failover paths"
+                />
+                <div class="scan-line" aria-hidden="true"></div>
+                <div class="floating-chip chip-top">
+                  <span>Service uptime</span>
+                  <strong>99.99%</strong>
+                </div>
+                <div class="floating-chip chip-bottom">
+                  <span>API gain</span>
+                  <strong>40%</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="metric-strip reveal" aria-label="Career metrics">
+            <article>
+              <strong data-count="8" data-suffix="+">0</strong>
+              <span>years building production software</span>
+            </article>
+            <article>
+              <strong data-count="1000" data-suffix="+">0</strong>
+              <span>daily users served by platform work</span>
+            </article>
+            <article>
+              <strong data-count="99.99" data-suffix="%">0</strong>
+              <span>uptime delivered on enterprise services</span>
+            </article>
+            <article>
+              <strong data-count="60" data-suffix="%">0</strong>
+              <span>manual processing reduction through automation</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-band platform" id="platform">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Platform architecture</p>
+            <h2>A service loop for cloud control planes, distributed APIs, and livesite operations</h2>
+            <p>
+              Platform engineering is the discipline of making complexity repeatable. The architecture below shows the
+              way I think about reliable service delivery: contracts first, asynchronous boundaries where needed,
+              deployment readiness before traffic, and observability that feeds the next design decision.
+            </p>
+          </div>
+
+          <div class="diagram-panel reveal" aria-label="Cloud platform service architecture diagram">
+            <div class="diagram-rail">
+              <article class="flow-node">
+                <span>01</span>
+                <h3>API Surface</h3>
+                <p>Stable REST contracts, SDK-ready models, auth boundaries, rate limits, and input validation.</p>
+              </article>
+              <article class="flow-node">
+                <span>02</span>
+                <h3>Service Runtime</h3>
+                <p>Java, GoLang, C#/.NET, and Python services with clear ownership and object-oriented design.</p>
+              </article>
+              <article class="flow-node">
+                <span>03</span>
+                <h3>Async Workloads</h3>
+                <p>Queues, worker pools, context propagation, graceful shutdown, and controlled retry orchestration.</p>
+              </article>
+              <article class="flow-node">
+                <span>04</span>
+                <h3>Data & Cache</h3>
+                <p>PostgreSQL, Redis, vector retrieval, durable records, cache invalidation, and consistency tradeoffs.</p>
+              </article>
+              <article class="flow-node">
+                <span>05</span>
+                <h3>Resilience Core</h3>
+                <p>Timeouts, backoff, idempotency, circuit breakers, failure domains, and blast-radius controls.</p>
+              </article>
+              <article class="flow-node">
+                <span>06</span>
+                <h3>Readiness Gate</h3>
+                <p>Provisioning, dependency validation, health checks, deployment sequencing, failover, and rollback.</p>
+              </article>
+              <article class="flow-node terminal-node">
+                <span>07</span>
+                <h3>Operate & Improve</h3>
+                <p>Metrics, alarms, incident triage, root cause analysis, runbooks, CI/CD, tests, and documentation.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-band craft" aria-label="Engineering craft">
+          <div class="section-heading reveal">
+            <p class="eyebrow">How I build</p>
+            <h2>The work is best when the system can explain itself</h2>
+          </div>
+          <div class="craft-grid">
+            <article class="craft-card reveal">
+              <div class="icon-pulse" aria-hidden="true"></div>
+              <h3>Design for the second request</h3>
+              <p>
+                Production systems retry, race, duplicate, and degrade. I build service paths that make those realities
+                explicit instead of treating them as edge cases.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <div class="icon-pulse amber" aria-hidden="true"></div>
+              <h3>Turn launches into repeatable rituals</h3>
+              <p>
+                Dependency checks, health gates, rollback paths, test automation, and deployment sequencing reduce
+                launch risk and help teams move faster with less suspense.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <div class="icon-pulse green" aria-hidden="true"></div>
+              <h3>Keep learning close to delivery</h3>
+              <p>
+                Runbooks, metrics, post-incident notes, and design reviews become part of the product, not paperwork
+                around it.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-band experience" id="experience">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Experience</p>
+            <h2>Cloud platforms, distributed services, service readiness, and operational ownership</h2>
+          </div>
+
+          <div class="experience-stack">
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Mar 2025 - Present</span>
+                <h3>Sprouts AI</h3>
+                <p>Software Engineer (AI Platform / Distributed Services) | Chicago, IL</p>
+              </div>
+              <ul>
+                <li>
+                  Architected a production Agentic AI platform achieving sub-second latency for 1K+ daily users by
+                  designing distributed Python/FastAPI services orchestrating LLM inference, RAG workflows, tool-calling
+                  agents, and third-party API integrations (OpenAI, Greenhouse ATS).
+                </li>
+                <li>
+                  Improved recommendation accuracy 35% in production GenAI workloads by building embedding-based
+                  retrieval and RAG matching pipelines with vector search, prompt engineering, and systematic
+                  offline/online evaluation.
+                </li>
+                <li>
+                  Ensured resiliency of mission-critical tier-one services, sustaining reliable livesite operations, by
+                  engineering containerized inference serving on cloud infrastructure with monitoring, automated retries,
+                  rate limiting, and safety guardrails.
+                </li>
+                <li>
+                  Reduced background-job failures and operational toil by building lightweight GoLang services and
+                  infrastructure tooling using goroutines, channels, worker pools, context-aware cancellation, retry
+                  orchestration, structured logging, and graceful shutdown.
+                </li>
+                <li>
+                  Raised release velocity and quality by establishing coding standards, CI/CD automation, Pytest coverage,
+                  and observability, and by driving consensus on major design changes with data-driven proposals across
+                  platform, infrastructure, and ML teams.
+                </li>
+              </ul>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Aug 2023 - Mar 2025</span>
+                <h3>Resilience Inc</h3>
+                <p>Software Engineer (Backend / Cloud Services) | Chicago, IL</p>
+              </div>
+              <ul>
+                <li>
+                  Cut page load time 30% for 10K+ users by architecting and deploying scalable, object-oriented backend
+                  services and REST APIs on cloud infrastructure supporting ML-driven personalization features.
+                </li>
+                <li>
+                  Boosted student engagement 40% by shipping the Selena learning application through the full software
+                  development lifecycle in an Agile, cross-functional environment with continuous deployment to
+                  production.
+                </li>
+                <li>
+                  Ensured zero-incident launches into new deployment environments by provisioning infrastructure,
+                  confirming service dependencies, validating health checks, and testing failover and rollback paths
+                  before routing production traffic.
+                </li>
+                <li>
+                  Achieved reliable, frequent production releases by adopting CI/CD automation (GitHub Actions),
+                  containerized deployment, and unit plus integration testing across backend and frontend codebases.
+                </li>
+              </ul>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Apr 2018 - Aug 2023</span>
+                <h3>Tata Steel</h3>
+                <p>Software Engineer (Java / Distributed Systems)</p>
+              </div>
+              <ul>
+                <li>
+                  Delivered 40% faster API responses and 99.99% uptime by architecting cloud-native Java and C#/.NET
+                  microservices for large-scale, highly distributed enterprise platforms serving mission-critical business
+                  workflows.
+                </li>
+                <li>
+                  Cut manual processing time 60% by building end-to-end automation and data pipelines for Learning &
+                  Development, IRIS, and Coaching platforms using Java microservices and full-stack services.
+                </li>
+                <li>
+                  Strengthened performance, security, and maintainability by applying SOLID design, dependency injection,
+                  async I/O, and layered service architecture in C# and Java, backed by coding standards and automated
+                  test pipelines adopted across teams.
+                </li>
+                <li>
+                  Sustained tier-one livesite operations at enterprise scale by leading deployment monitoring, incident
+                  triage, and root cause analysis, and authoring technical documentation and runbooks.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-band projects" id="projects">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Projects</p>
+            <h2>Systems work across AI orchestration, low-level engineering, data pipelines, and cloud operations</h2>
+            <p>
+              Every project below includes a source-code link and a demo, live app, paper, notebook, or runnable
+              reference link so reviewers can inspect both the implementation and the result.
+            </p>
+          </div>
+
+          <div class="project-controls reveal" aria-label="Project filters">
+            <button class="filter-button active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="platform">Platform</button>
+            <button class="filter-button" type="button" data-filter="ai">AI</button>
+            <button class="filter-button" type="button" data-filter="systems">Systems</button>
+            <button class="filter-button" type="button" data-filter="apps">Apps</button>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card reveal" data-category="ai platform">
+              <div class="project-topline"><span>AI</span><strong>LangGraph</strong></div>
+              <h3>AskMyStore</h3>
+              <p>LangGraph orchestration experience for store-aware conversational workflows and tool-backed actions.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://ask-my-store.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="ai platform">
+              <div class="project-topline"><span>AI</span><strong>LangChain</strong></div>
+              <h3>LangChain Chat With Search</h3>
+              <p>Search-augmented conversational AI that connects retrieval, query routing, and generated answers.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="ai platform">
+              <div class="project-topline"><span>AI</span><strong>Agents</strong></div>
+              <h3>AgentFlow</h3>
+              <p>Agent orchestration patterns using OpenAI agent tooling for multi-step reasoning and tool execution.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/openAI-Agent-SDK" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://github.com/devthedevil/openAI-Agent-SDK" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="ai platform">
+              <div class="project-topline"><span>AI</span><strong>Recommendation</strong></div>
+              <h3>Movie Recommendation Research</h3>
+              <p>IEEE-published comparative study of recommendation-system techniques and feature engineering.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="platform apps">
+              <div class="project-topline"><span>FinTech</span><strong>React</strong></div>
+              <h3>TradeSentinel</h3>
+              <p>Trading surveillance experience that surfaces market signals through a focused web interface.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="platform systems">
+              <div class="project-topline"><span>Market Data</span><strong>C++</strong></div>
+              <h3>CME MDP 3.0 Feed Handler</h3>
+              <p>Low-latency multicast market-data feed handler with protocol parsing and performance-aware design.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="platform ai">
+              <div class="project-topline"><span>Data</span><strong>Streaming</strong></div>
+              <h3>Real-time Stock Market Analysis Pipeline</h3>
+              <p>Streaming pipeline for ingesting, processing, and analyzing stock-market data in real time.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="platform">
+              <div class="project-topline"><span>Go</span><strong>Backend</strong></div>
+              <h3>HireLoop</h3>
+              <p>Distributed backend service focused on REST APIs, concurrency, explicit errors, and maintainability.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="systems">
+              <div class="project-topline"><span>Kernel</span><strong>C</strong></div>
+              <h3>Character Device Driver</h3>
+              <p>Linux character device driver work demonstrating kernel interfaces, buffers, and device I/O flow.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="systems">
+              <div class="project-topline"><span>OS</span><strong>Systems</strong></div>
+              <h3>Experimental Operating System</h3>
+              <p>EXPOS operating-system project covering process, memory, filesystem, and low-level execution concepts.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="systems">
+              <div class="project-topline"><span>Hardware</span><strong>RISC</strong></div>
+              <h3>16-Bit RISC Processor</h3>
+              <p>Hardware lab implementation of a compact RISC processor architecture and instruction flow.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="platform">
+              <div class="project-topline"><span>Protocol</span><strong>MCP</strong></div>
+              <h3>MCP</h3>
+              <p>Model Context Protocol exploration for tool exposure, context exchange, and agent integration.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/MCP" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://github.com/devthedevil/MCP" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="platform">
+              <div class="project-topline"><span>Kubernetes</span><strong>DevOps</strong></div>
+              <h3>Voting App</h3>
+              <p>Kubernetes deployment project showing service composition, container orchestration, and cluster basics.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Kubernetes-K8" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://github.com/devthedevil/Kubernetes-K8" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="apps">
+              <div class="project-topline"><span>React</span><strong>Social</strong></div>
+              <h3>Strangers</h3>
+              <p>React application with client-side flows, reusable components, and a deployed interactive UI.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://strangers-react.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="apps">
+              <div class="project-topline"><span>iOS</span><strong>Swift</strong></div>
+              <h3>Pitch Perfect</h3>
+              <p>iOS app project for recording, transforming, and playing audio with native mobile UI patterns.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="apps">
+              <div class="project-topline"><span>Android</span><strong>Game</strong></div>
+              <h3>TicTacToe Game</h3>
+              <p>Android game implementation focused on simple state management, mobile UI, and app packaging.</p>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-band research" id="research">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Research and proof points</p>
+            <h2>Recommendation systems, certificates, and the discipline behind production choices</h2>
+          </div>
+          <div class="research-grid">
+            <a class="research-tile reveal" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">
+              <span>Published paper</span>
+              <strong>Comparative Study of Movie Recommendation Systems using Feature Engineering</strong>
+              <p>IEEE publication connecting feature design, recommendation quality, and measurable evaluation.</p>
+            </a>
+            <a class="research-tile reveal" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">
+              <span>Notebook</span>
+              <strong>Recommendation source code</strong>
+              <p>Runnable notebook showing the experimental foundation behind the paper.</p>
+            </a>
+            <a class="research-tile reveal" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">
+              <span>Certificate</span>
+              <strong>Verified credential</strong>
+              <p>Additional evidence of consistent learning, documentation, and follow-through.</p>
+            </a>
+          </div>
+        </section>
+
+        <section class="section-band contact" aria-label="Contact">
+          <div class="contact-panel reveal">
+            <p class="eyebrow">Contact</p>
+            <h2>Ready to build resilient platforms and useful services.</h2>
+            <p>
+              I am reachable at <a href="mailto:devkumar.dklv@gmail.com">devkumar.dklv@gmail.com</a> and keep current
+              engineering work visible through GitHub and LeetCode.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="mailto:devkumar.dklv@gmail.com">Email Me</a>
+              <a class="button secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+              <a class="button secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
