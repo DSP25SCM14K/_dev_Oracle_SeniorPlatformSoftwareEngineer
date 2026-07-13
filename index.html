@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dev Kumar | Senior Platform Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio for Dev Kumar, a senior platform software engineer focused on distributed cloud services, PKI, certificate lifecycle management, KMS/HSM, mTLS, secure APIs, and livesite operations."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="assets/secure-platform-trust-hero.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="platform-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Dev Kumar home">
+        <span class="brand-mark">DK</span>
+        <span class="brand-name">Dev Kumar</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#platform">Platform</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <div class="hero-copy">
+          <p class="eyebrow">Senior platform / distributed services / PKI</p>
+          <h1>Trust services built for livesite.</h1>
+          <p class="hero-lede">
+            I build secure distributed platforms where Java, GoLang, C#, Python, REST APIs, Kubernetes,
+            certificate automation, key management, observability, and incident discipline work as one
+            dependable service surface.
+          </p>
+          <div class="dynamic-line" aria-live="polite">
+            <span>Current focus</span>
+            <strong id="typewriter"></strong>
+          </div>
+          <div class="hero-actions" aria-label="Contact links">
+            <a class="button primary" href="mailto:devkumar.dklv@gmail.com">Email Dev</a>
+            <a class="button ghost" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Secure cloud trust platform visual">
+          <img src="assets/secure-platform-trust-hero.png" alt="Dark secure cloud platform with certificate chains, key vaults, Kubernetes workloads, protected service paths, and observability dashboards" />
+          <div class="hero-chip chip-a">certificate lifecycle</div>
+          <div class="hero-chip chip-b">KMS / HSM keys</div>
+          <div class="hero-chip chip-c">mTLS service mesh</div>
+        </div>
+      </section>
+
+      <section class="metrics-strip" aria-label="Impact metrics">
+        <article>
+          <strong><span class="metric-number" data-count="99">0</span><span class="metric-unit">.99%</span></strong>
+          <p>uptime for mission-critical distributed services</p>
+        </article>
+        <article>
+          <strong><span class="metric-number" data-count="40">0</span><span class="metric-unit">%</span></strong>
+          <p>faster API responses across enterprise platforms</p>
+        </article>
+        <article>
+          <strong><span class="metric-number" data-count="0">0</span><span class="metric-unit"> incidents</span></strong>
+          <p>new-environment launches after readiness checks</p>
+        </article>
+        <article>
+          <strong><span class="metric-number" data-count="30">0</span><span class="metric-unit">%</span></strong>
+          <p>page-load reduction through scalable backend APIs</p>
+        </article>
+      </section>
+
+      <section id="platform" class="section-band reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Trust platform topology</p>
+          <h2>Secure services become reliable when identity, keys, and operations move together.</h2>
+          <p>
+            The platform work that matters is the connective tissue: certificate requests, issuance,
+            validation, deployment, renewal, rotation, revocation, expiration monitoring, service contracts,
+            secrets protection, and the dashboards that prove the system is healthy.
+          </p>
+        </div>
+
+        <div class="architecture-grid">
+          <div class="platform-diagram" aria-label="PKI-backed cloud service platform diagram">
+            <svg viewBox="0 0 980 520" role="img" aria-labelledby="diagram-title diagram-desc">
+              <title id="diagram-title">PKI-backed cloud service platform diagram</title>
+              <desc id="diagram-desc">
+                API services, certificate authorities, KMS/HSM storage, Kubernetes workloads, CI/CD automation,
+                and livesite observability form a secure platform loop.
+              </desc>
+              <defs>
+                <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#64f4df" />
+                  <stop offset="45%" stop-color="#8b7cff" />
+                  <stop offset="100%" stop-color="#ffb45f" />
+                </linearGradient>
+                <filter id="glow">
+                  <feGaussianBlur stdDeviation="5" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+              <path class="flow-line line-main" d="M90 174 C220 112, 314 144, 432 206 S646 312, 836 190" />
+              <path class="flow-line line-alt" d="M94 354 C230 418, 348 372, 468 320 S660 190, 850 340" />
+              <path class="flow-line line-ops" d="M190 262 C326 260, 412 398, 548 394 S752 388, 880 264" />
+
+              <g class="node source" transform="translate(34 126)">
+                <rect width="158" height="100" rx="8" />
+                <text x="79" y="39">REST APIs</text>
+                <text x="79" y="66">contracts, auth</text>
+              </g>
+              <g class="node" transform="translate(252 122)">
+                <rect width="168" height="104" rx="8" />
+                <text x="84" y="40">Cert lifecycle</text>
+                <text x="84" y="68">issue, renew</text>
+              </g>
+              <g class="node core" transform="translate(440 190)">
+                <rect width="194" height="124" rx="8" />
+                <text x="97" y="45">Trust core</text>
+                <text x="97" y="73">PKI, mTLS, JWT</text>
+              </g>
+              <g class="node" transform="translate(682 124)">
+                <rect width="174" height="102" rx="8" />
+                <text x="87" y="40">KMS / HSM</text>
+                <text x="87" y="68">keys, signing</text>
+              </g>
+              <g class="node target" transform="translate(790 312)">
+                <rect width="154" height="98" rx="8" />
+                <text x="77" y="39">Livesite</text>
+                <text x="77" y="66">SLOs, RCA</text>
+              </g>
+              <g class="node" transform="translate(220 324)">
+                <rect width="184" height="96" rx="8" />
+                <text x="92" y="38">CI/CD + IaC</text>
+                <text x="92" y="64">gates, rollback</text>
+              </g>
+              <g class="node check" transform="translate(594 338)">
+                <rect width="174" height="90" rx="8" />
+                <text x="87" y="35">Kubernetes</text>
+                <text x="87" y="61">workloads</text>
+              </g>
+              <g class="ops-band">
+                <rect x="312" y="42" width="408" height="72" rx="8" />
+                <text x="516" y="72">monitoring, rotation, recovery</text>
+                <text x="516" y="96">operational excellence loop</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="system-notes">
+            <article>
+              <span>01</span>
+              <h3>Automate trust before it expires</h3>
+              <p>Certificates, chains, trust stores, rotation windows, revocation paths, and expiration alerts should be visible before they become incidents.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Protect the service boundary</h3>
+              <p>mTLS, OAuth 2.0, OpenID Connect, JWT validation, secrets controls, and KMS/HSM-backed signing keep service-to-service traffic accountable.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Operate for diagnosis</h3>
+              <p>Retries, timeouts, rate limits, health checks, structured logs, and runbooks make failure modes smaller and recovery paths clearer.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band craft-section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Engineering texture</p>
+          <h2>The satisfying part is making secure systems feel calm.</h2>
+          <p>
+            I like the work where abstract guarantees become operational habits: a certificate renews before
+            anyone worries, a key rotation leaves an audit trail, a service degrades instead of falling over,
+            and a production issue teaches the platform how to be better next time.
+          </p>
+        </div>
+        <div class="craft-grid">
+          <article>
+            <strong>Design for trust</strong>
+            <p>PKI, mTLS, secure coding, and key custody need to be part of the architecture, not a final review checklist.</p>
+          </article>
+          <article>
+            <strong>Make rollouts observable</strong>
+            <p>Readiness checks, dashboards, logs, and rollback paths turn new environments into measured launches.</p>
+          </article>
+          <article>
+            <strong>Lead through clarity</strong>
+            <p>Standards, design reviews, mentoring, and documentation keep distributed ownership practical as systems grow.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section-band reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>Cloud platform services, PKI, secure APIs, and tier-one operations.</h2>
+        </div>
+        <div id="experience-list" class="experience-list"></div>
+      </section>
+
+      <section id="projects" class="section-band reveal">
+        <div class="section-heading projects-heading">
+          <div>
+            <p class="eyebrow">Projects</p>
+            <h2>Evidence across platform security, agents, systems, and cloud operations.</h2>
+          </div>
+          <div class="filter-bar" aria-label="Project filters">
+            <button class="filter-button active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="platform">Platform</button>
+            <button class="filter-button" type="button" data-filter="agents">Agents</button>
+            <button class="filter-button" type="button" data-filter="systems">Systems</button>
+            <button class="filter-button" type="button" data-filter="apps">Apps</button>
+          </div>
+        </div>
+        <div id="project-grid" class="project-grid"></div>
+      </section>
+
+      <section id="contact" class="section-band contact-section reveal">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Ready to build secure platform services that stay steady in production.</h2>
+          <p>
+            I am interested in cloud platform work where distributed systems, PKI, cryptography,
+            service reliability, and operational ownership meet in production.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:devkumar.dklv@gmail.com">devkumar.dklv@gmail.com</a>
+          <a href="tel:+13125328223">+1-312-532-8223</a>
+          <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">github.com/devthedevil</a>
+          <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">leetcode.com/u/dev_kumar_dklv</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
